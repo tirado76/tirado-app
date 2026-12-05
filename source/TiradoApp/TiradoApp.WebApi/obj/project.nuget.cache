@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "H2SjP5DrA+o=",
+  "success": true,
+  "projectFilePath": "C:\\Projects\\tirado-app\\source\\TiradoApp\\TiradoApp.WebApi\\TiradoApp.WebApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\richi\\.nuget\\packages\\microsoft.aspnetcore.openapi\\11.0.0\\microsoft.aspnetcore.openapi.11.0.0.nupkg.sha512",
+    "C:\\Users\\richi\\.nuget\\packages\\microsoft.openapi\\3.11.0\\microsoft.openapi.3.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}

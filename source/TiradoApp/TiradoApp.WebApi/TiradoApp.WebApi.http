@@ -1,0 +1,11 @@
+@TiradoApp.WebApi_HostAddress = http://localhost:5136
+
+GET {{TiradoApp.WebApi_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{TiradoApp.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
