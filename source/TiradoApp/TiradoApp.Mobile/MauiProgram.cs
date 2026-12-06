@@ -1,4 +1,6 @@
 using Microsoft.Extensions.Logging;
+using TiradoApp.Mobile.Services;
+using TiradoApp.Mobile.Views;
 
 namespace TiradoApp.Mobile
 {
@@ -18,6 +20,11 @@ namespace TiradoApp.Mobile
 #if DEBUG
     		builder.Logging.AddDebug();
 #endif
+
+            builder.Services.AddSingleton<AuthService>();
+            builder.Services.AddTransient<LoginPage>();
+            builder.Services.AddTransient<DashboardPage>();
+            builder.Services.AddTransient<RegisterPage>();
 
             return builder.Build();
         }

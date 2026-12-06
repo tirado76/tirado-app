@@ -1,11 +1,10 @@
 <Shell
     x:Class="TiradoApp.Mobile.AppShell"
-    xmlns:local="clr-namespace:TiradoApp.Mobile"
-    Title="TiradoApp.Mobile">
+    xmlns:views="clr-namespace:TiradoApp.Mobile.Views"
+       Shell.FlyoutBehavior="Disabled">
 
-    <ShellContent
-        Title="Home"
-        ContentTemplate="{DataTemplate local:MainPage}"
-        Route="MainPage" />
+    <ShellContent Route="LoginPage" ContentTemplate="{DataTemplate views:LoginPage}" />
+    <ShellContent Route="RegisterPage" ContentTemplate="{DataTemplate views:RegisterPage}" />
+    <ShellContent Route="DashboardPage" ContentTemplate="{DataTemplate views:DashboardPage}" />
 
 </Shell>

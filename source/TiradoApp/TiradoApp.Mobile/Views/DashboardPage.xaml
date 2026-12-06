@@ -1,0 +1,8 @@
+<ContentPage x:Class="TiradoApp.Mobile.Views.DashboardPage"
+             Title="Dashboard">
+    <VerticalStackLayout Padding="30" Spacing="20" VerticalOptions="Center">
+        <Label Text="Dashboard" FontSize="28" FontAttributes="Bold" HorizontalOptions="Center" />
+        <Label x:Name="WelcomeLabel" Text="Loading..." FontSize="18" HorizontalOptions="Center" />
+        <Button Text="Logout" Clicked="OnLogoutClicked" BackgroundColor="Crimson" TextColor="White" />
+    </VerticalStackLayout>
+</ContentPage>

@@ -1,0 +1,28 @@
+<ContentPage x:Class="TiradoApp.Mobile.Views.LoginPage"
+             Title="Login">
+    <VerticalStackLayout Padding="30" Spacing="15" VerticalOptions="Center">
+
+        <!-- Step 1: Credentials -->
+        <VerticalStackLayout x:Name="CredentialsSection" Spacing="15">
+            <Label Text="Welcome Back" FontSize="28" FontAttributes="Bold" HorizontalOptions="Center" />
+            <Entry x:Name="EmailEntry" Placeholder="Email" />
+            <Entry x:Name="PasswordEntry" Placeholder="Password" IsPassword="True" />
+            <Button Text="Login" Clicked="OnLoginClicked" />
+            <Button Text="Don't have an account? Sign Up"
+        Clicked="OnGoToRegisterClicked"
+        BackgroundColor="Transparent"
+        TextColor="Gray" />
+        </VerticalStackLayout>
+
+        <!-- Step 2: Two-Factor Verification (Hidden initially) -->
+        <VerticalStackLayout x:Name="TwoFactorSection" Spacing="15" IsVisible="False">
+            <Label Text="Two-Factor Verification" FontSize="24" FontAttributes="Bold" HorizontalOptions="Center" />
+            <Label Text="Enter the 6-digit code sent to you." FontSize="14" TextColor="Gray" HorizontalOptions="Center" />
+            <Entry x:Name="OtpEntry" Placeholder="000000" Keyboard="Numeric" MaxLength="6" HorizontalTextAlignment="Center" FontSize="22" />
+            <Button Text="Verify Code" Clicked="OnVerify2FaClicked" />
+            <Button Text="Back to Login" Clicked="OnBackToLoginClicked" BackgroundColor="Transparent" TextColor="Gray" />
+        </VerticalStackLayout>
+
+        <ActivityIndicator x:Name="LoadingSpinner" IsRunning="False" IsVisible="False" />
+    </VerticalStackLayout>
+</ContentPage>

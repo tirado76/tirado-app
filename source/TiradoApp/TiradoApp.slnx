@@ -1,4 +1,6 @@
 <Solution>
-  <Project Path="TiradoApp.Mobile/TiradoApp.Mobile.csproj" Id="d28289cb-9ed8-4f43-91b5-4252e130c8c1" />
+  <Project Path="TiradoApp.Mobile/TiradoApp.Mobile.csproj" Id="d28289cb-9ed8-4f43-91b5-4252e130c8c1">
+    <Build Solution="Debug|*" Project="false" />
+  </Project>
   <Project Path="TiradoApp.WebApi/TiradoApp.WebApi.csproj" Id="c3f281a8-d2c1-4df3-8ff5-459304415a35" />
 </Solution>

@@ -1,38 +1,12 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Projects\\tirado-app\\source\\TiradoApp\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{D28289CB-9ED8-4F43-91B5-4252E130C8C1}|TiradoApp.Mobile\\TiradoApp.Mobile.csproj|c:\\projects\\tirado-app\\source\\tiradoapp\\tiradoapp.mobile\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D28289CB-9ED8-4F43-91B5-4252E130C8C1}|TiradoApp.Mobile\\TiradoApp.Mobile.csproj|solutionrelative:tiradoapp.mobile\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": [
-        {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 0,
-          "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MainPage.xaml.cs",
-              "DocumentMoniker": "C:\\Projects\\tirado-app\\source\\TiradoApp\\TiradoApp.Mobile\\MainPage.xaml.cs",
-              "RelativeDocumentMoniker": "TiradoApp.Mobile\\MainPage.xaml.cs",
-              "ToolTip": "C:\\Projects\\tirado-app\\source\\TiradoApp\\TiradoApp.Mobile\\MainPage.xaml.cs",
-              "RelativeToolTip": "TiradoApp.Mobile\\MainPage.xaml.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAswBQAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T23:04:00.951Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            }
-          ]
-        }
-      ]
+      "DocumentGroups": []
     }
   ]
 }

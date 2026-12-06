@@ -1,0 +1,18 @@
+<ContentPage x:Class="TiradoApp.Mobile.Views.RegisterPage"
+             Title="Create Account">
+    <VerticalStackLayout Padding="30" Spacing="15" VerticalOptions="Center">
+        <Label Text="Create Account" FontSize="28" FontAttributes="Bold" HorizontalOptions="Center" />
+
+        <Entry x:Name="EmailEntry" Placeholder="Email" Keyboard="Email" />
+        <Entry x:Name="PasswordEntry" Placeholder="Password" IsPassword="True" />
+        <Entry x:Name="ConfirmPasswordEntry" Placeholder="Confirm Password" IsPassword="True" />
+
+        <Button Text="Sign Up" Clicked="OnRegisterClicked" />
+        <Button Text="Already have an account? Log In"
+                Clicked="OnBackToLoginClicked"
+                BackgroundColor="Transparent"
+                TextColor="Gray" />
+
+        <ActivityIndicator x:Name="LoadingSpinner" IsRunning="False" IsVisible="False" />
+    </VerticalStackLayout>
+    </ContentPage>
